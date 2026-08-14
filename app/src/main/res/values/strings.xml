@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhilTerm</string>
+    <string name="offline_mode">Mode hors ligne</string>
+    <string name="online_mode">Mode en ligne</string>
+    <string name="switch_mode">Changer de mode</string>
+    <string name="menu">Menu</string>
+</resources>
